@@ -1,0 +1,108 @@
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:1024, ASM
+
+Scanning the drive for archives:
+1 file, 52428800 bytes (50 MiB)
+
+Listing archive: /mnt/sda1/tmp/zip/2024_parent_camera.7z.001
+
+--
+Path = /mnt/sda1/tmp/zip/2024_parent_camera.7z.001
+Type = Split
+Physical Size = 52428800
+Volumes = 31
+Total Physical Size = 1573377185
+----
+Path = 2024_parent_camera.7z
+Size = 1573377185
+--
+Path = 2024_parent_camera.7z
+Type = 7z
+Physical Size = 1573377185
+Headers Size = 2289
+Method = LZMA2:25
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 01:43:27 D....            0            0  2024_parent_camera
+2026-07-02 12:05:38 ....A      1734866   1573374896  2024_parent_camera/IMG_20240101_213703_HDR.jpg
+2026-07-02 12:05:26 ....A      3659215               2024_parent_camera/IMG_20240113_172043_HDR.jpg
+2026-07-02 12:05:26 ....A      3733899               2024_parent_camera/IMG_20240113_172052_HDR.jpg
+2026-07-02 12:05:26 ....A      3904791               2024_parent_camera/IMG_20240113_172114_HDR.jpg
+2026-07-02 12:05:26 ....A      2912843               2024_parent_camera/IMG_20240120_113339_HDR.jpg
+2026-07-02 12:05:26 ....A      1843835               2024_parent_camera/IMG_20240405_065214_HDR.jpg
+2026-07-02 12:05:26 ....A      2337803               2024_parent_camera/IMG_20240406_150139_HDR.jpg
+2026-07-02 12:05:25 ....A      1486433               2024_parent_camera/IMG_20240406_151035_HDR.jpg
+2026-07-02 12:05:25 ....A      1883679               2024_parent_camera/IMG_20240419_074319_HDR.jpg
+2026-07-02 12:05:25 ....A      3618422               2024_parent_camera/IMG_20240502_174959_HDR.jpg
+2026-07-02 12:05:25 ....A      2454641               2024_parent_camera/IMG_20240503_080212_HDR.jpg
+2026-07-02 12:05:25 ....A      2710106               2024_parent_camera/IMG_20240609_130618_HDR.jpg
+2026-07-02 12:05:25 ....A      1890254               2024_parent_camera/IMG_20240614_210105_HDR.jpg
+2026-07-02 12:05:25 ....A      1098960               2024_parent_camera/IMG_20240617_195820.jpg
+2026-07-02 12:05:24 ....A       662086               2024_parent_camera/IMG_20240803_161316.heif
+2026-07-02 12:04:32 ....A       709725               2024_parent_camera/IMG_20240804_112103.heif
+2026-07-02 12:04:31 ....A       758717               2024_parent_camera/IMG_20240824_204945.heif
+2026-07-02 12:04:31 ....A       412999               2024_parent_camera/IMG_20240929_175903.heif
+2026-07-02 12:04:31 ....A       462896               2024_parent_camera/IMG_20240929_175905.heif
+2026-07-02 12:04:12 ....A      1423263               2024_parent_camera/IMG_20241013_205232.jpg
+2026-07-02 12:04:12 ....A      1243104               2024_parent_camera/IMG_20241013_205524.jpg
+2026-07-02 12:04:12 ....A      3002052               2024_parent_camera/IMG_20241013_205558.jpg
+2026-07-02 11:56:28 ....A       948802               2024_parent_camera/KEETA_RIDER_20240329_125448.jpg
+2026-07-02 12:04:32 ....A     35049230               2024_parent_camera/VID_20240804_112132.mp4
+2026-07-02 12:04:31 ....A      9646782               2024_parent_camera/VID_20240827_193412.mp4
+2026-07-02 12:04:31 ....A     16634098               2024_parent_camera/VID_20240929_175911.mp4
+2026-07-02 12:04:31 ....A     88324824               2024_parent_camera/VID_20240929_180024.mp4
+2024-11-17 12:56:47 ....A      1517581               2024_parent_camera/image03346011-C425-4C61-A532-5DFF6D1F60B4.jpg
+2024-09-29 10:21:40 ....A      1315138               2024_parent_camera/image05D8C351-F863-41B9-904C-F7FA5AE892AD.jpg
+2024-07-01 12:02:46 ....A      1170631               2024_parent_camera/image0BDDE924-34AB-4F5C-AF1B-C2AA467A6A0B.jpg
+2024-03-23 02:50:10 ....A      3977347               2024_parent_camera/image18AC37CA-66AA-4D62-8313-CF2206284FF2.jpg
+2024-03-23 02:50:50 ....A       456440               2024_parent_camera/image20853645-8C23-417B-BEB4-4EF49F6DCFAB.jpg
+2024-05-29 22:41:56 ....A      2593115               2024_parent_camera/image2FAB0A9E-095B-4B4D-A881-DFE9AC7842A8.jpg
+2024-07-16 11:23:39 ....A      2045863               2024_parent_camera/image31A03F59-8E67-4C9F-B081-2005D307DD71.jpg
+2024-07-01 12:03:43 ....A      1124175               2024_parent_camera/image3749E02C-A949-4EE2-B624-879805E7022B.jpg
+2024-07-01 12:02:18 ....A      1766267               2024_parent_camera/image3F238697-CCD5-4D0D-9834-8CCE2F35C85E.jpg
+2024-02-25 01:22:21 ....A       449830               2024_parent_camera/image4451AB45-A6F7-4BC9-A5B1-BCC160D3B860.jpg
+2025-08-26 13:06:22 ....A       242750               2024_parent_camera/image4A904FFC-70FE-471C-BAA7-F550D5CE12ED.jpg
+2025-08-26 13:05:53 ....A       233781               2024_parent_camera/image57539634-38A1-429A-9FF7-B68B4B68A05D.jpg
+2025-10-07 01:09:20 ....A      1691741               2024_parent_camera/image67E43C35-8929-41F3-B975-A0B4B9977872.jpg
+2024-07-16 11:23:51 ....A      2157701               2024_parent_camera/image6A1AD5E1-4041-4D5F-9A23-A13E275C8B26.jpg
+2024-07-01 12:03:35 ....A      1178019               2024_parent_camera/image775F841E-A75A-4C19-B8D4-CC61B9475DD5.jpg
+2025-11-05 09:10:02 ....A      2109176               2024_parent_camera/image93C92719-C897-456D-8B0D-88E3ACB35315.jpg
+2023-11-18 11:16:39 ....A       224098               2024_parent_camera/image980B4965-A222-4F67-8C03-801F6E7D31CD.jpg
+2024-11-17 12:56:11 ....A      1482440               2024_parent_camera/imageA516E071-CB0A-4233-A9F7-AD4A57F482D8.jpg
+2024-07-09 11:28:32 ....A      2138971               2024_parent_camera/imageB35E4B5F-D8EF-4C01-BE98-72C01CC4F294.jpg
+2024-11-16 04:21:28 ....A       290229               2024_parent_camera/imageC4B52394-5600-4559-967B-F34F68F2066B.jpg
+2024-07-24 23:05:30 ....A       106075               2024_parent_camera/imageCF2CE970-E445-4A30-B6F5-08C52A402A38.jpg
+2026-04-04 05:38:21 ....A      1815055               2024_parent_camera/imageD4C6A822-CF7B-46B4-A0F0-BA5564F4BA43.jpg
+2026-04-04 05:38:47 ....A       234902               2024_parent_camera/imageD7D2303B-61D8-43F6-B8BD-F15C68B1365B.jpg
+2025-10-15 00:16:13 ....A      1764567               2024_parent_camera/imageD897D0D2-D4BB-472A-89CD-D3DDC0FD9D3B.jpg
+2024-07-01 12:03:30 ....A      1200170               2024_parent_camera/imageDA253DCC-A594-4C6A-AADB-41CC4D5AEE1C.jpg
+2024-02-15 02:35:39 ....A      3920440               2024_parent_camera/imageDEB97E25-9A79-4C53-B8B7-B055E81B8AD2.jpg
+2024-07-18 11:36:38 ....A      1974812               2024_parent_camera/imageE16E63EA-701D-4F5B-BCCA-47227A4C7F7A.jpg
+2024-11-16 04:19:30 ....A       272882               2024_parent_camera/imageED245265-9F52-4B34-827C-411020BEC7F4.jpg
+2024-02-25 01:21:59 ....A       449989               2024_parent_camera/imageEF984AB7-1DE4-4BB6-BF38-0C88DE890D9D.jpg
+2024-04-12 09:53:29 ....A      2778003               2024_parent_camera/imageF37483ED-97C3-477D-8FE0-A7822567C7BA.jpg
+2026-04-04 05:38:58 ....A      2063647               2024_parent_camera/imageF4ACCE71-0298-4B6B-B9CD-D88552B8C9ED.jpg
+2024-07-22 11:52:31 ....A      2142597               2024_parent_camera/imageFD625876-F29D-4C6F-8464-58DA83C0EEF4.jpg
+2024-07-09 11:18:19 ....A     13067427               2024_parent_camera/video0BCF2CB1-1337-4308-ABCE-5E88B0FBCE31.mp4
+2024-07-24 11:24:11 ....A     21648381               2024_parent_camera/video1448E0AC-3BE2-40B2-B21E-141EFEB5007B.mp4
+2025-08-26 13:05:37 ....A      2854036               2024_parent_camera/video188C5BB3-894C-43C0-9984-D75CC0EB6889.mp4
+2024-09-12 11:26:30 ....A     15670213               2024_parent_camera/video2FF75B6C-322C-4001-AC2E-CC2A66B0D086.mp4
+2024-08-27 11:47:11 ....A     99522400               2024_parent_camera/video4768435A-5DA7-4C7E-A366-1C30C31A00D3.mp4
+2024-08-27 11:46:57 ....A     13468732               2024_parent_camera/video4A68DFEE-A2F1-47AF-B569-1E2D648B3AA0.mp4
+2023-11-09 12:44:42 ....A    229881295               2024_parent_camera/video53C4DA79-FC5D-459D-B68B-79D873FA48FA.mp4
+2024-07-09 11:20:12 ....A    173867016               2024_parent_camera/video69712030-5024-4C0C-AF4B-1555823D6221.mp4
+2023-11-09 05:13:56 ....A     28437179               2024_parent_camera/video9E3738BC-3F5A-4D98-81C3-DC54720B20AE.mp4
+2024-07-27 02:18:30 ....A    737005222               2024_parent_camera/videoC0986CE5-90D8-4560-924A-380758851773.mp4
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 01:43:27         1576858658   1573374896  69 files, 1 folders
+
+------------------- ----- ------------ ------------  ------------------------
+2026-07-03 01:43:27         1576858658   1573374896  69 files, 1 folders
+
+Archives: 1
+Volumes: 31
+Total archives size: 1573377185
